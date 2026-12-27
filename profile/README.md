@@ -14,6 +14,10 @@ Manage your Node.js projects from one desktop. Start development servers, check 
 
 Source and downloads will appear here when the beta opens. In the meantime, [see UanOps in action](https://uansoftware.com/uanops).
 
+## Support the developer
+
+You can support Aaron Lamb’s work on Uan’s open-source projects through [Buy Me a Coffee](https://buymeacoffee.com/aaronuan) or [Aaron’s Lyfe on Patreon](https://www.patreon.com/c/u97357122). Contributions go to Aaron personally. They’re optional and don’t affect your access to the software.
+
 ## Get involved
 
 [Suggest a profile improvement](https://github.com/Uan-OpenSource/.github/issues/new/choose) or [read the contribution guide](https://github.com/Uan-OpenSource/.github/blob/main/CONTRIBUTING.md). Please use private reporting for security concerns.
